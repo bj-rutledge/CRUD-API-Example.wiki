@@ -4,6 +4,11 @@
 
 Welcome to the wiki for the CRUD API Example project! This resource is designed to help us document our project's structure, guidelines, and important information.
 
+I started this project because I wanted to create something that represented my skills as a developer as I searched for a job and that others would find it a useful resource when creating their own APIs. A major skill of any developer is being able to work with others, so I have opened this source up for contribution. My idea here is, it will also give other developers an opportunity to showcase their skills and ability to work on team projects. It's a win-win! So, if you are a developer who is looking to showcase your skills, please, feel free to contribute to this simple project. 
+
+## Goal: 
+My goal here is to create a simple CRUD API Example. *Simple* doesn't mean easy here. We are creating a robust API that tackles a couple of real-world challenges. This API is meant to simulate the workflow of storing data for a simple Point of Sale system (POS). That means it needs to have the ability to handle multiple data across multiple intersections.  
+
 ## Coding Standards
 
 We believe in maintaining a high standard of code quality to ensure the project's maintainability and readability. Please adhere to the following coding standards when contributing to this project:
@@ -45,3 +50,7 @@ const myValue = MyClass.CONSTANT_VALUE;
 13. **Updates:** Keep the wiki up to date with any changes in project structure, coding standards, or best practices.
 
 14. **Organization:** Use headers, bullet points, and tables to maintain a clean and organized structure within the wiki pages.
+
+
+##How to Contribute: 
+If you would like to contribute, feel free to go through open issues. If you see something that you would like to take on, feel free to drop a comment to start a discussion about it. I check this repo most days. Also, feel free to create a fork and tackle the issue on your own. If a PR is received and passes code review, the changes will be merged. 
