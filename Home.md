@@ -7,7 +7,7 @@ Welcome to the wiki for the CRUD API Example project! This resource is designed 
 I started this project because I wanted to create something that represented my skills as a developer as I searched for a job and that others would find it a useful resource when creating their own APIs. A major skill of any developer is being able to work with others, so I have opened this source up for contribution. My idea here is, it will also give other developers an opportunity to showcase their skills and ability to work on team projects. It's a win-win! So, if you are a developer who is looking to showcase your skills, please, feel free to contribute to this simple project. 
 
 ## Goal: 
-My goal here is to create a simple CRUD API Example. *Simple* doesn't mean easy here. We are creating a robust API that tackles a couple of real-world challenges. This API is meant to simulate the workflow of storing, retrieving, and manipulating data for a simple Point of Sale system (POS). That means it needs to have the ability to handle multiple data across multiple intersections.  
+My goal here is to create a simple CRUD API Example. *Simple* doesn't mean easy here. We are creating a robust API that tackles a couple of real-world challenges. This API is meant to simulate the workflow of storing, retrieving, and manipulating data for a simple Point of Sale system (POS). That means it needs to have the ability to handle multiple data across multiple intersections. The primary objective in this data handling is efficiency. Therefore, much thought must go into weighing the costs and benefits of any strategy in the design of the data access layer (DAL). 
 
 ## Coding Standards
 
