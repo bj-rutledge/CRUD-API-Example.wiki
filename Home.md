@@ -45,11 +45,11 @@ const myValue = MyClass.CONSTANT_VALUE;
 11. **Objects:** The general rule of thumb is: if the same `object` is built multiple times, it might be better to build a `class`. 
 ## Wiki Guidelines
 
-12. **Contribution:** Feel free to contribute to this wiki by adding relevant project documentation, guidelines, or any other useful information. Use a clear and organized structure when adding new content.
+1. **Contribution:** Feel free to contribute to this wiki by adding relevant project documentation, guidelines, or any other useful information. Use a clear and organized structure when adding new content.
 
-13. **Updates:** Keep the wiki up to date with any changes in project structure, coding standards, or best practices.
+2. **Updates:** Keep the wiki up to date with any changes in project structure, coding standards, or best practices.
 
-14. **Organization:** Use headers, bullet points, and tables to maintain a clean and organized structure within the wiki pages.
+3. **Organization:** Use headers, bullet points, and tables to maintain a clean and organized structure within the wiki pages.
 
 
 ##How to Contribute: 
