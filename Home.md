@@ -48,7 +48,7 @@ const myValue = MyClass.CONSTANT_VALUE;
 ## How to Contribute
 If you would like to contribute, feel free to go through open issues. If you see something that you would like to take on, feel free to drop a comment to start a discussion about it. I check this repo most days. Also, feel free to create a fork and tackle the issue on your own. If a PR is received and passes code review, the changes will be merged. 
 
-If there you review the code and see something that you would like to contribute to you are welcome to create an issue; however, my preference is that you start a conversation in the `Ideas` section of the `Discussions` tab. 
+If you review the code and see something that you would like to contribute to that is not a currently listed issue, you are welcome to create an issue; however, my preference is that you start a conversation in the `Ideas` section of the `Discussions` tab. 
 
 
 ## Wiki Guidelines
