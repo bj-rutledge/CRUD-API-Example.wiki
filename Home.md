@@ -16,7 +16,11 @@ We believe in maintaining a high standard of code quality to ensure the project'
  */
 ```
 
-2. **Naming Conventions:** Use descriptive and meaningful names for variables, functions, and classes. Follow the naming conventions for the language you are using (e.g., camelCase for JavaScript, PascalCase for C#).
+2. **Naming Conventions:** Use descriptive and meaningful names for variables, functions, and classes. This project uses `camelCase` for variables, objects, methods, and properties, `PasquelCase` for classes, and `MACRO_CASE` for class constant properties:
+```Javascropt 
+const myNumber = 22; 
+const myValue = MyClass.CONSTANT_VALUE; 
+```
 
 3. **Comments:** Include comments to explain complex logic or any non-obvious code. Use clear and concise language in your comments. Comments should be a guide for others to understand your code.
 
@@ -30,19 +34,14 @@ We believe in maintaining a high standard of code quality to ensure the project'
 
 8. **Readability:** As this project is meant to be an example of a CRUD API, code readability is important. Code should be self documenting when possible. If not, then document code with clear comments describing the logic. 
 
-9. **Case:** This project uses `camelCase` for variables, objects, methods, and properties, `PasquelCase` for classes, and `MACRO_CASE` for class constant properties:
-```Javascropt 
-const myNumber = 22; 
-const myValue = MyClass.CONSTANT_VALUE; 
-```
-10. **Variable Declaration:** When defining variablees we avoide the use of `var` unless we have a need for that variable to be hoisted. Use instead block scope keywords: `const` & `let`. If using `var` provide a comment as to the reasoning. 
+9. **Variable Declaration:** When defining variables we avoid the use of `var` unless we have a need for that variable to be hoisted. Use instead block scope keywords: `const` & `let`. If using `var` provide a comment as to the reasoning. 
 
-11. **Function Declaration:** Declaring functions use either `arrow functions` or the `function` keyword. 
-12. **Objects:** The general rule of thumb is: if the same `object` is built multiple times, it might be better to build a `class`. 
+10. **Function Declaration:** Declaring functions use either `arrow functions` or the `function` keyword. 
+11. **Objects:** The general rule of thumb is: if the same `object` is built multiple times, it might be better to build a `class`. 
 ## Wiki Guidelines
 
-1. **Contribution:** Feel free to contribute to this wiki by adding relevant project documentation, guidelines, or any other useful information. Use a clear and organized structure when adding new content.
+12. **Contribution:** Feel free to contribute to this wiki by adding relevant project documentation, guidelines, or any other useful information. Use a clear and organized structure when adding new content.
 
-2. **Updates:** Keep the wiki up to date with any changes in project structure, coding standards, or best practices.
+13. **Updates:** Keep the wiki up to date with any changes in project structure, coding standards, or best practices.
 
-3. **Organization:** Use headers, bullet points, and tables to maintain a clean and organized structure within the wiki pages.
+14. **Organization:** Use headers, bullet points, and tables to maintain a clean and organized structure within the wiki pages.
