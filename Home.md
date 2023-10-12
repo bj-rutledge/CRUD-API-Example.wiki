@@ -45,7 +45,7 @@ const myValue = MyClass.CONSTANT_VALUE;
 11. **Objects:** The general rule of thumb is: if the same `object` is built multiple times, it might be better to build a `class`. 
 
 
-## How to Contribute:
+## How to Contribute
 If you would like to contribute, feel free to go through open issues. If you see something that you would like to take on, feel free to drop a comment to start a discussion about it. I check this repo most days. Also, feel free to create a fork and tackle the issue on your own. If a PR is received and passes code review, the changes will be merged. 
 
 
